@@ -1,0 +1,15 @@
+Report Pack Notes
+
+Use `report.html` when presenting results to leads, managers, or project teams.
+
+Use CSV files when:
+- filtering in Excel
+- attaching raw evidence to tickets
+- comparing PASS / FAIL items
+- splitting work by bus or subsystem
+
+Recommended report flow
+1. Open `report.html`
+2. Review KPI cards and DBC coverage
+3. Filter to FAIL or UNSTABLE items
+4. Use `issues.csv` and `message_fail.csv` as supporting evidence
